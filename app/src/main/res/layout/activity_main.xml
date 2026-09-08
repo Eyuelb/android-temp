@@ -5,19 +5,28 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:keepScreenOn="true"
     tools:context=".MainActivity">
 
     <LinearLayout
         android:layout_width="409dp"
         android:layout_height="729dp"
         android:orientation="vertical"
-        tools:layout_editor_absoluteX="1dp"
-        tools:layout_editor_absoluteY="1dp">
+        android:background="#000000"
+        android:gravity="center"
+        android:keepScreenOn="true"
+        android:padding="16dp"
+        >
 
         <Button
             android:id="@+id/btn_send"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Send" />
+        <Button
+            android:id="@+id/btn_test_send"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Test Send" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

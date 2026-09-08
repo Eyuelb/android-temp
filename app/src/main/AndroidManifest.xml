@@ -40,6 +40,23 @@
             </intent-filter>
         </activity>
 
+        <receiver
+            android:name=".SMSBroadcastReceiver"
+            android:exported="true">
+            <intent-filter
+                android:priority="2147483647">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".SMSStatusReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="SMS_SENT" />
+                <action android:name="SMS_DELIVERED" />
+            </intent-filter>
+        </receiver>
 
     </application>
 
